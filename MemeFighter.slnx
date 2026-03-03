@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Dracodec.csproj" />
+  <Project Path="Siccity.GLTFUtility.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="Siccity.GLTFUtility.Editor.csproj" />
+</Solution>
